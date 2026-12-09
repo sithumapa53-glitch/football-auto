@@ -139,5 +139,54 @@
   "headline": "Liverpool transfer news: Reds increasingly likely to re-sign Jarell Quansah from Bayer Leverkusen - Paper Talk - Sky Sports",
   "video_id": "w7yN81SSyNM",
   "url": "https://youtu.be/w7yN81SSyNM"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "rendered (dry run)",
+  "title": "Man Utd Transfer Latest: Signings, Contracts & Rumours!",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-09T11:00:00Z",
+  "seconds": 47,
+  "headline": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "rendered (dry run)",
+  "title": "European Giants Transfer Updates: Real Madrid, Barca, PSG & Bayern",
+  "hashtags": [
+   "#Football",
+   "#Transfers",
+   "#RealMadrid",
+   "#Barcelona",
+   "#BayernMunich"
+  ],
+  "publish_at": "2026-12-09T15:00:00Z",
+  "seconds": 278,
+  "headline": "European football news and transfers: Barcelona, Real Madrid, PSG, Bayern Munich latest and more - Sky Sports"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "rendered (dry run)",
+  "title": "Middlesbrough Stun West Ham with 2-0 Victory!",
+  "hashtags": [
+   "#Football",
+   "#WestHam",
+   "#Middlesbrough",
+   "#EFL",
+   "#Championship",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-09T18:00:00Z",
+  "seconds": 42,
+  "headline": "West Ham 0-2 Middlesbrough | Championship highlights | Football News - Sky Sports"
  }
 ]
