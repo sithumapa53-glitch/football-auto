@@ -16,5 +16,23 @@
   "format": "short",
   "status": "failed",
   "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
  }
 ]
