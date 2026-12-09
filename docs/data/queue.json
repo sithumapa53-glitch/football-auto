@@ -34,5 +34,54 @@
   "format": "short",
   "status": "failed",
   "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "rendered (dry run)",
+  "title": "Liverpool Shock Transfer: Jarell Quansah Returning to Anfield?",
+  "hashtags": [
+   "#LiverpoolFC",
+   "#TransferNews",
+   "#LFC",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-09T11:00:00Z",
+  "seconds": 43,
+  "headline": "Liverpool transfer news: Reds increasingly likely to re-sign Jarell Quansah from Bayer Leverkusen - Paper Talk - Sky Sports"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "rendered (dry run)",
+  "title": "Man Utd Defensive Crisis: January Transfers Needed",
+  "hashtags": [
+   "#ManUtd",
+   "#Pochettino",
+   "#TransferNews",
+   "#PremierLeague",
+   "#ChampionsLeague"
+  ],
+  "publish_at": "2026-12-09T15:00:00Z",
+  "seconds": 271,
+  "headline": "Man Utd 1-1 RB Leipzig: Alarming defensive stats highlight Mauricio Pochettino's need for signings in January transfer window - Sky Sports"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "rendered (dry run)",
+  "title": "Vinicius Jr Offered to Arsenal? Huge Transfer Updates!",
+  "hashtags": [
+   "#Football",
+   "#Transfers",
+   "#Arsenal",
+   "#ManUtd",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-09T18:00:00Z",
+  "seconds": 42,
+  "headline": "Transfer news LIVE: Arsenal offered Vinicius Jr; Nico Paz move; Man Utd want Chelsea target; Liverpool latest - London Evening Standard"
  }
 ]
