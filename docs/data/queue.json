@@ -188,5 +188,59 @@
   "publish_at": "2026-12-09T18:00:00Z",
   "seconds": 42,
   "headline": "West Ham 0-2 Middlesbrough | Championship highlights | Football News - Sky Sports"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal Transfer News: Nusa Chosen Over Vinicius?",
+  "hashtags": [
+   "#Arsenal",
+   "#PremierLeague",
+   "#Transfers",
+   "#Gunners",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-10T11:00:00Z",
+  "seconds": 44,
+  "headline": "Arsenal told to sign Nusa over Vinicius as Romano claims January transfer to happen on one condition - Football365",
+  "video_id": "qzdZGSyleu4",
+  "url": "https://youtu.be/qzdZGSyleu4"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "Arsenal Transfer Latest: Live Updates on Signings, Loans and Contracts",
+  "hashtags": [
+   "#Arsenal",
+   "#Transfers",
+   "#PremierLeague",
+   "#FootballNews"
+  ],
+  "publish_at": "2026-12-09T15:00:00Z",
+  "seconds": 277,
+  "headline": "Arsenal transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
+  "video_id": "-TdgTZaxeZA",
+  "url": "https://youtu.be/-TdgTZaxeZA"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Middlesbrough Stun West Ham with 2-0 Win!",
+  "hashtags": [
+   "#Middlesbrough",
+   "#WestHam",
+   "#Championship",
+   "#SkySports",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-09T18:00:00Z",
+  "seconds": 39,
+  "headline": "West Ham 0-2 Middlesbrough | Championship highlights | Football News - Sky Sports",
+  "video_id": "zNVnS7ZS1D8",
+  "url": "https://youtu.be/zNVnS7ZS1D8"
  }
 ]
