@@ -44,16 +44,54 @@ def _ask(system: str, user: str) -> str:
             model=CLAUDE_MODEL, max_tokens=6000, system=system,
             messages=[{"role": "user", "content": user}])
         return "".join(b.text for b in msg.content if b.type == "text")
-    key = os.environ["GEMINI_API_KEY"]
-    r = requests.post(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
-        headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+    return _gemini(system, user)
+
+
+_GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+_GEMINI_FALLBACKS = ["gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-3-flash-preview",
+                     "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+
+
+def _gemini_call(name, system, user, headers):
+    return requests.post(
+        f"{_GEMINI_BASE}/models/{name}:generateContent",
+        headers=headers,
         json={"systemInstruction": {"parts": [{"text": system}]},
               "contents": [{"role": "user", "parts": [{"text": user}]}],
               "generationConfig": {"temperature": 0.8, "responseMimeType": "application/json"}},
         timeout=180)
-    r.raise_for_status()
-    return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+
+
+def _gemini(system: str, user: str) -> str:
+    headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"}
+    tried, last = [], None
+    candidates = [GEMINI_MODEL] + _GEMINI_FALLBACKS
+    while candidates:
+        name = candidates.pop(0)
+        if name in tried:
+            continue
+        tried.append(name)
+        r = _gemini_call(name, system, user, headers)
+        if r.status_code in (404, 429, 503):  # model missing / quota / busy: try the next one
+            print(f"[gemini] {name} -> HTTP {r.status_code}, trying next")
+            last = r
+        else:
+            r.raise_for_status()
+            print(f"[gemini] using {name}")
+            return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        if not candidates:  # nothing left: ask the API which flash models this key can use
+            try:
+                lst = requests.get(f"{_GEMINI_BASE}/models", headers=headers,
+                                   params={"pageSize": 200}, timeout=30).json().get("models", [])
+                candidates = [m["name"].split("/")[-1] for m in lst
+                              if "generateContent" in m.get("supportedGenerationMethods", [])
+                              and "flash" in m["name"]
+                              and not any(x in m["name"] for x in ("image", "tts", "live", "audio", "robotics"))]
+                candidates = [c for c in candidates if c not in tried][:6]
+                print(f"[gemini] discovered models: {candidates}")
+            except Exception as e:
+                print(f"[gemini] model discovery failed: {e}")
+    last.raise_for_status()
 
 
 def generate(fmt: str, candidates: list[dict], already_today: list[str]) -> dict:
