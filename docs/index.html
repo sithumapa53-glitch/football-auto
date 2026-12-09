@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Football Auto Studio</title>
+<style>
+  :root{--bg:#f6f7f4;--card:#fff;--ink:#14201a;--mute:#5d6b63;--line:#dfe4de;--accent:#0f7b3f;--warn:#b3261e;--blue:#1b5fd6}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--card:#17201b;--ink:#e8efe9;--mute:#95a49a;--line:#27332c;--accent:#4cc27f;--warn:#ff8a80;--blue:#7aa7ff}}
+  :root[data-theme="dark"]{--bg:#0f1512;--card:#17201b;--ink:#e8efe9;--mute:#95a49a;--line:#27332c;--accent:#4cc27f;--warn:#ff8a80;--blue:#7aa7ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+  main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+  h1{font-size:1.6rem;margin:0 0 4px}
+  .sub{color:var(--mute);margin:0 0 20px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .stat b{display:block;font-size:1.6rem}
+  .stat span{color:var(--mute);font-size:.85rem}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+  .item h3{margin:0 0 6px;font-size:1.02rem}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--mute);font-size:.85rem}
+  .pill{padding:1px 9px;border-radius:99px;border:1px solid var(--line);font-size:.78rem}
+  .scheduled{color:var(--accent);border-color:var(--accent)}
+  .failed{color:var(--warn);border-color:var(--warn)}
+  .tags{margin-top:6px;color:var(--blue);font-size:.88rem}
+  a{color:var(--blue)}
+  .empty{color:var(--mute);padding:24px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Football Auto Studio</h1>
+  <p class="sub">Daily videos, generated and scheduled automatically. Times shown in Sri Lanka time.</p>
+  <div class="stats" id="stats"></div>
+  <div id="list"></div>
+</main>
+<script>
+const fmt = iso => new Date(iso).toLocaleString('en-GB',{timeZone:'Asia/Colombo',weekday:'short',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('data/queue.json?'+Date.now()).then(r=>r.json()).then(q=>{
+  const ok=q.filter(x=>x.status==='scheduled').length, bad=q.filter(x=>x.status==='failed').length;
+  document.getElementById('stats').innerHTML =
+    `<div class="stat"><b>${q.length}</b><span>Videos tracked</span></div>
+     <div class="stat"><b>${ok}</b><span>Scheduled / live</span></div>
+     <div class="stat"><b>${bad}</b><span>Failed</span></div>`;
+  const list=document.getElementById('list');
+  if(!q.length){list.innerHTML='<div class="empty">No videos yet. Run the workflow once from the Actions tab.</div>';return;}
+  list.innerHTML=[...q].reverse().map(x=>`
+    <div class="item">
+      <h3>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title||'(no title)')}</h3>
+      <div class="meta">
+        <span class="pill ${x.status==='scheduled'?'scheduled':x.status==='failed'?'failed':''}">${esc(x.status)}</span>
+        <span>${esc(x.format)}</span>
+        ${x.publish_at?`<span>Publishes ${fmt(x.publish_at)}</span>`:''}
+        ${x.seconds?`<span>${x.seconds}s</span>`:''}
+      </div>
+      ${x.hashtags?`<div class="tags">${x.hashtags.map(esc).join(' ')}</div>`:''}
+      ${x.error?`<div class="meta" style="color:var(--warn)">${esc(x.error)}</div>`:''}
+    </div>`).join('');
+}).catch(()=>{document.getElementById('list').innerHTML='<div class="empty">Could not load queue.json</div>'});
+</script>
+</body>
+</html>
