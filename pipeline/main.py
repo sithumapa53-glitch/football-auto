@@ -7,6 +7,7 @@
 import argparse
 import datetime as dt
 import json
+import sys
 import traceback
 
 from . import render, scriptgen, topics
@@ -71,6 +72,8 @@ def main():
 
     QUEUE_JSON.parent.mkdir(parents=True, exist_ok=True)
     QUEUE_JSON.write_text(json.dumps(queue[-60:], indent=1))
+    if any(e.get("status") == "failed" for e in queue[-len(SLOTS):]):
+        sys.exit(1)  # make the GitHub run red so failures are visible
 
 
 if __name__ == "__main__":
