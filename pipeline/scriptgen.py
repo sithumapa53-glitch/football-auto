@@ -3,9 +3,11 @@ import json
 import os
 import re
 
-import anthropic
+import requests
 
 from .config import CLAUDE_MODEL, FORMATS
+
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 SYSTEM = """You write scripts for an original English football (soccer) news/explainer YouTube channel.
 HARD RULES:
@@ -34,8 +36,24 @@ SCHEMA = """{
 }"""
 
 
-def _client():
-    return anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
+def _ask(system: str, user: str) -> str:
+    """Use Claude if ANTHROPIC_API_KEY is set, otherwise free Gemini."""
+    if os.getenv("ANTHROPIC_API_KEY"):
+        import anthropic
+        msg = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"]).messages.create(
+            model=CLAUDE_MODEL, max_tokens=6000, system=system,
+            messages=[{"role": "user", "content": user}])
+        return "".join(b.text for b in msg.content if b.type == "text")
+    key = os.environ["GEMINI_API_KEY"]
+    r = requests.post(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
+        headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+        json={"systemInstruction": {"parts": [{"text": system}]},
+              "contents": [{"role": "user", "parts": [{"text": user}]}],
+              "generationConfig": {"temperature": 0.8, "responseMimeType": "application/json"}},
+        timeout=180)
+    r.raise_for_status()
+    return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
 
 def generate(fmt: str, candidates: list[dict], already_today: list[str]) -> dict:
@@ -57,15 +75,12 @@ HEADLINES:
 
 Return JSON in this shape:
 {SCHEMA}"""
-    msg = _client().messages.create(
-        model=CLAUDE_MODEL,
-        max_tokens=6000,
-        system=SYSTEM,
-        messages=[{"role": "user", "content": user}],
-    )
-    text = "".join(b.text for b in msg.content if b.type == "text")
+    text = _ask(SYSTEM, user)
     m = re.search(r"\{.*\}", text, re.S)
-    data = json.loads(re.sub(r"//.*", "", m.group(0)))
+    try:
+        data = json.loads(m.group(0))
+    except json.JSONDecodeError:  # model copied the // comments from the schema
+        data = json.loads(re.sub(r"\s//[^\n\"]*$", "", m.group(0), flags=re.M))
     _validate(data)
     if fmt == "short" and "#Shorts" not in data["hashtags"]:
         data["hashtags"].append("#Shorts")
