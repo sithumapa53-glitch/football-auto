@@ -242,5 +242,60 @@
   "headline": "West Ham 0-2 Middlesbrough | Championship highlights | Football News - Sky Sports",
   "video_id": "zNVnS7ZS1D8",
   "url": "https://youtu.be/zNVnS7ZS1D8"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Why Man Utd's January Transfer Plans Just Took a Huge Hit",
+  "hashtags": [
+   "#ManUtd",
+   "#ManchesterUnited",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-10T11:00:00Z",
+  "seconds": 44,
+  "headline": "Man United won\u2019t have director of football in place for transfer window - The Times",
+  "video_id": "CvxILf_mORs",
+  "url": "https://youtu.be/CvxILf_mORs"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "Arsenal vs Real Madrid: Champions League Clash Analysis",
+  "hashtags": [
+   "#ChampionsLeague",
+   "#Arsenal",
+   "#RealMadrid",
+   "#UCL",
+   "#FootballNews"
+  ],
+  "publish_at": "2026-12-10T15:00:00Z",
+  "seconds": 274,
+  "headline": "Arsenal vs Real Madrid LIVE! Champions League lineups, match updates, news, score and analysis | Football News - Sky Sports",
+  "video_id": "-YC4iLa1RcY",
+  "url": "https://youtu.be/-YC4iLa1RcY"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Chelsea Plot Alex Scott Swap Deal as Man Utd Eye Rival Full-Back",
+  "hashtags": [
+   "#Football",
+   "#Chelsea",
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-10T18:00:00Z",
+  "seconds": 40,
+  "headline": "Latest transfer news today: Chelsea plot swap deal to win Alex Scott race as Man Utd eye rival full-back - Football Whispers",
+  "video_id": "p0EkanC0TE0",
+  "url": "https://youtu.be/p0EkanC0TE0"
  }
 ]
