@@ -297,5 +297,60 @@
   "headline": "Latest transfer news today: Chelsea plot swap deal to win Alex Scott race as Man Utd eye rival full-back - Football Whispers",
   "video_id": "p0EkanC0TE0",
   "url": "https://youtu.be/p0EkanC0TE0"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal's Stance on Vinicius Junior Real Madrid Rumors",
+  "hashtags": [
+   "#Arsenal",
+   "#ViniciusJunior",
+   "#RealMadrid",
+   "#TransferNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-11T11:00:00Z",
+  "seconds": 48,
+  "headline": "Arsenal transfer news: Gunners stance on 'once-in-a-career' Vinicius Junior move as Real Madrid leave Brazilian winger out - Sports Mole",
+  "video_id": "vwtlGUyXg4E",
+  "url": "https://youtu.be/vwtlGUyXg4E"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "Real Madrid Defender Offered to Man United and Chelsea in January?",
+  "hashtags": [
+   "#Football",
+   "#TransferNews",
+   "#RealMadrid",
+   "#PremierLeague",
+   "#ManUnited"
+  ],
+  "publish_at": "2026-12-11T15:00:00Z",
+  "seconds": 289,
+  "headline": "Real Madrid transfer news: Defender 'offered' to Man United, Chelsea ahead of January window - Sports Mole",
+  "video_id": "ABENc1spbDY",
+  "url": "https://youtu.be/ABENc1spbDY"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Tottenham Scouting \u00a333m Striker? Spurs Transfer News Update",
+  "hashtags": [
+   "#Tottenham",
+   "#Spurs",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-11T18:00:00Z",
+  "seconds": 40,
+  "headline": "Tottenham transfer news: 'Desperate' Spurs scouts watch \u00a333m Champions League striker as Roberto De Zerbi demands more - Sports Mole",
+  "video_id": "uuMPJSyPeLc",
+  "url": "https://youtu.be/uuMPJSyPeLc"
  }
 ]
