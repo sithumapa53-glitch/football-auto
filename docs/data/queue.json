@@ -352,5 +352,61 @@
   "headline": "Tottenham transfer news: 'Desperate' Spurs scouts watch \u00a333m Champions League striker as Roberto De Zerbi demands more - Sports Mole",
   "video_id": "uuMPJSyPeLc",
   "url": "https://youtu.be/uuMPJSyPeLc"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal Target Antonio Nusa as January Interest Intensifies",
+  "hashtags": [
+   "#Arsenal",
+   "#TransferNews",
+   "#PremierLeague",
+   "#AntonioNusa",
+   "#Gunners",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-12T11:00:00Z",
+  "seconds": 41,
+  "headline": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window - Sky Sports",
+  "video_id": "LlIMAaLLoXs",
+  "url": "https://youtu.be/LlIMAaLLoXs"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "Middlesbrough Take Firm Stance on Will Lankshear Amid PL Interest",
+  "hashtags": [
+   "#TransferNews",
+   "#PremierLeague",
+   "#MiddlesbroughFC",
+   "#Everton",
+   "#NewcastleUnited"
+  ],
+  "publish_at": "2026-12-12T15:00:00Z",
+  "seconds": 211,
+  "headline": "Will Lankshear transfer news: Middlesbrough insist striker not for sale amid interest from Everton and Newcastle - Sky Sports",
+  "video_id": "LMgpyNNyf6o",
+  "url": "https://youtu.be/LMgpyNNyf6o"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal Hold Talks for Brazilian Starlet Breno Sales!",
+  "hashtags": [
+   "#Arsenal",
+   "#TransferNews",
+   "#PremierLeague",
+   "#AFC",
+   "#BrenoSales",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-12T18:00:00Z",
+  "seconds": 39,
+  "headline": "Arsenal transfer news: Gunners hold further talks over move for Vasco da Gama starlet Breno Sales - Paper Talk - Sky Sports",
+  "video_id": "j1YvrsgVASA",
+  "url": "https://youtu.be/j1YvrsgVASA"
  }
 ]
