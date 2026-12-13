@@ -408,5 +408,60 @@
   "headline": "Arsenal transfer news: Gunners hold further talks over move for Vasco da Gama starlet Breno Sales - Paper Talk - Sky Sports",
   "video_id": "j1YvrsgVASA",
   "url": "https://youtu.be/j1YvrsgVASA"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal Transfer Shortlist: Vinicius Jr Off the Table?",
+  "hashtags": [
+   "#Arsenal",
+   "#PremierLeague",
+   "#TransferNews",
+   "#RealMadrid",
+   "#Gunners",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-13T11:00:00Z",
+  "seconds": 41,
+  "headline": "Arsenal transfer news: Real Madrid star Vinicius Jr off the table as club draw up eight-man January shortlist of forward targets - Paper Talk - Sky Sports",
+  "video_id": "Fyv5JdYD_Sk",
+  "url": "https://youtu.be/Fyv5JdYD_Sk"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "What's Going Wrong at Man City? 3-3 Chelsea Chaos & Stats Drop",
+  "hashtags": [
+   "#ManCity",
+   "#ChelseaFC",
+   "#PremierLeague",
+   "#Maresca",
+   "#FootballNews"
+  ],
+  "publish_at": "2026-12-13T15:00:00Z",
+  "seconds": 257,
+  "headline": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side",
+  "video_id": "tWcHNO_0EnQ",
+  "url": "https://youtu.be/tWcHNO_0EnQ"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Are Manchester City's Attacking Struggles Becoming a Problem?",
+  "hashtags": [
+   "#ManCity",
+   "#PremierLeague",
+   "#ChampionsLeague",
+   "#FootballNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-13T18:00:00Z",
+  "seconds": 42,
+  "headline": "Man City attacking stats have dropped off and cost them in recent Premier League and Champions League run - Sky Sports",
+  "video_id": "ZzsmqOPP1N4",
+  "url": "https://youtu.be/ZzsmqOPP1N4"
  }
 ]
