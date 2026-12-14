@@ -463,5 +463,59 @@
   "headline": "Man City attacking stats have dropped off and cost them in recent Premier League and Champions League run - Sky Sports",
   "video_id": "ZzsmqOPP1N4",
   "url": "https://youtu.be/ZzsmqOPP1N4"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Are Man Utd Really in a Relegation Battle?",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#Pochettino",
+   "#FootballNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-14T11:00:00Z",
+  "seconds": 47,
+  "headline": "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palace defeat - Sky Sports",
+  "video_id": "bzQzQ_kAvz4",
+  "url": "https://youtu.be/bzQzQ_kAvz4"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "Arsenal's 8-Man January Shortlist Revealed: Vinicius Jr Decision Made",
+  "hashtags": [
+   "#Arsenal",
+   "#PremierLeague",
+   "#Transfers",
+   "#Gunners"
+  ],
+  "publish_at": "2026-12-14T15:00:00Z",
+  "seconds": 297,
+  "headline": "Arsenal transfer news: Real Madrid star Vinicius Jr off the table as club draw up eight-man January shortlist of forward targets - Paper Talk | Football News - Sky Sports",
+  "video_id": "96dLdbJEMKE",
+  "url": "https://youtu.be/96dLdbJEMKE"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal Go 6 Points Clear! Martin Odegaard Shines in 4-1 Win",
+  "hashtags": [
+   "#Arsenal",
+   "#PremierLeague",
+   "#Odegaard",
+   "#Gunners",
+   "#FootballNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-14T18:00:00Z",
+  "seconds": 37,
+  "headline": "Arsenal 4-1 Bournemouth: Martin Odegaard scores twice as Gunners go six points clear at top of Premier League - Sky Sports",
+  "video_id": "GK5-0YUAt7Q",
+  "url": "https://youtu.be/GK5-0YUAt7Q"
  }
 ]
