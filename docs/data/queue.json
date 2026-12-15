@@ -517,5 +517,60 @@
   "headline": "Arsenal 4-1 Bournemouth: Martin Odegaard scores twice as Gunners go six points clear at top of Premier League - Sky Sports",
   "video_id": "GK5-0YUAt7Q",
   "url": "https://youtu.be/GK5-0YUAt7Q"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Arsenal Face PSG Battle for RB Leipzig Target Antonio Nusa",
+  "hashtags": [
+   "#Arsenal",
+   "#PSG",
+   "#Transfers",
+   "#RBLeipzig",
+   "#FootballNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-15T11:00:00Z",
+  "seconds": 42,
+  "headline": "Arsenal transfer news: PSG join race for Gunners target RB Leipzig winger Antonio Nusa - Paper Talk | Football News - Sky Sports :: Arsenal transfer news: PSG join race for Gunners target RB Leipzig winger Antonio Nusa - Paper Talk | Football News&nbsp;&nbsp;Sky Sports",
+  "video_id": "Hdx--SNVieI",
+  "url": "https://youtu.be/Hdx--SNVieI"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "scheduled",
+  "title": "Inter Milan Open to January Departure for Former Man City Defender",
+  "hashtags": [
+   "#TransferNews",
+   "#PremierLeague",
+   "#ManCity",
+   "#InterMilan",
+   "#Football"
+  ],
+  "publish_at": "2026-12-15T15:00:00Z",
+  "seconds": 294,
+  "headline": "John Stones transfer news: Inter Milan willing to let former Man City defender leave in January after just six months - Sky Sports",
+  "video_id": "GXg1YZVPy8E",
+  "url": "https://youtu.be/GXg1YZVPy8E"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "scheduled",
+  "title": "Man City Transfer News: Latest Updates on Signings and Contracts",
+  "hashtags": [
+   "#ManCity",
+   "#PremierLeague",
+   "#Transfers",
+   "#FootballNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-15T18:00:00Z",
+  "seconds": 42,
+  "headline": "Man City transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports :: Man City transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts\u00a0\u00a0Sky Sports",
+  "video_id": "QEbyIBhKfYg",
+  "url": "https://youtu.be/QEbyIBhKfYg"
  }
 ]
