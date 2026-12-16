@@ -572,5 +572,56 @@
   "headline": "Man City transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports :: Man City transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts\u00a0\u00a0Sky Sports",
   "video_id": "QEbyIBhKfYg",
   "url": "https://youtu.be/QEbyIBhKfYg"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Chelsea Scout 'Next Dzeko' as Man Utd Eye Bargain",
+  "hashtags": [
+   "#PremierLeague",
+   "#Chelsea",
+   "#ManUtd",
+   "#TransferNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-16T11:00:00Z",
+  "seconds": 41,
+  "headline": "Latest transfer news today: Chelsea scout 'next Edin Dzeko' as Man Utd eye \u00a310m full-back bargain - Football Whispers",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Man Utd January Transfer Plan: Top Target Chosen in Massive Overhaul",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#MUFC",
+   "#Football"
+  ],
+  "publish_at": "2026-12-16T15:00:00Z",
+  "seconds": 163,
+  "headline": "Man Utd choose top priority January signing as five transfer targets, five stars available for sale revealed - Football365",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Man Utd Eye \u00a370m January Move for Striker?",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-16T18:00:00Z",
+  "seconds": 43,
+  "headline": "Man Utd transfer news: Middlesbrough striker Will Lankshear monitored ahead of \u00a370m January move - Paper Talk",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
