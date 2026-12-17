@@ -623,5 +623,56 @@
   "seconds": 43,
   "headline": "Man Utd transfer news: Middlesbrough striker Will Lankshear monitored ahead of \u00a370m January move - Paper Talk",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Victor Osimhen Breaks Silence on Man Utd Transfer Rumours!",
+  "hashtags": [
+   "#ManUtd",
+   "#Osimhen",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-17T11:00:00Z",
+  "seconds": 43,
+  "headline": "Man United transfer news: Victor Osimhen calls every rumour 'false' but does not rule out Red Devils move - Sports Mole",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Man United Identify Prime January Target from Dortmund",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Dortmund"
+  ],
+  "publish_at": "2026-12-17T15:00:00Z",
+  "seconds": 251,
+  "headline": "Man Utd transfer news: Borussia Dortmund defender Nico Schlotterbeck made prime January target - Paper Talk - Sky Sports :: Man Utd transfer news: Borussia Dortmund defender Nico Schlotterbeck made prime January target - Paper Talk\u00a0\u00a0Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Man Utd January Targets Revealed: Hall & Robinson In?",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#LewisHall",
+   "#AntoneeRobinson",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-17T18:00:00Z",
+  "seconds": 43,
+  "headline": "Man Utd transfer news: Lewis Hall and Antonee Robinson among January targets but not Folarin Balogun - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
