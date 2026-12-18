@@ -674,5 +674,45 @@
   "seconds": 43,
   "headline": "Man Utd transfer news: Lewis Hall and Antonee Robinson among January targets but not Folarin Balogun - Sky Sports",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Netflix Wins Broadcast Rights for Men's World Cup!",
+  "hashtags": [
+   "#WorldCup",
+   "#Netflix",
+   "#FootballNews",
+   "#Soccer",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-18T11:00:00Z",
+  "seconds": 41,
+  "headline": "Netflix wins US rights for 2030 & 2034 World Cups",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Is Man Utd Really in a Relegation Fight? Rooney's Warning",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#WayneRooney",
+   "#Pochettino",
+   "#FootballNews"
+  ],
+  "publish_at": "2026-12-18T15:00:00Z",
+  "seconds": 267,
+  "headline": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
  }
 ]
