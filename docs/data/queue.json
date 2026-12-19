@@ -714,5 +714,55 @@
   "format": "short",
   "status": "failed",
   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Manchester United's major January transfer update",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#Football",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-19T11:00:00Z",
+  "seconds": 36,
+  "headline": "JJ Gabriel transfer news: Manchester United and Real Madrid progressing over deal for 16-year-old forward - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Pochettino's January Blueprint: Inside Manchester United's Winter Shake-up",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Pochettino"
+  ],
+  "publish_at": "2026-12-19T15:00:00Z",
+  "seconds": 184,
+  "headline": "Man United transfer news: Mauricio Pochettino discusses club's January plans ahead of busy window - Sports Mole",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Can Man City Still Sign Stars Amid 114 Charges?",
+  "hashtags": [
+   "#ManCity",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-19T18:00:00Z",
+  "seconds": 40,
+  "headline": "Man City transfer news: Enzo Maresca says appeal over Premier League charges will not impact players wanting to join in January window - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
