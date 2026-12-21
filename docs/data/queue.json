@@ -794,5 +794,57 @@
   "seconds": 41,
   "headline": "Man Utd and Arsenal transfer news: Premier League rivals in race to sign Ollie Watkins - Paper Talk - Sky Sports",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Is Federico Chiesa Leaving Liverpool in January?",
+  "hashtags": [
+   "#Liverpool",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Chiesa",
+   "#LFC",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-21T11:00:00Z",
+  "seconds": 44,
+  "headline": "Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Kai Havertz Goal Leaves Man Utd Bottom as Arsenal Make History",
+  "hashtags": [
+   "#Arsenal",
+   "#ManUtd",
+   "#PremierLeague",
+   "#KaiHavertz",
+   "#TransferNews"
+  ],
+  "publish_at": "2026-12-21T15:00:00Z",
+  "seconds": 265,
+  "headline": "Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Liverpool face transfer threat as Bayern Munich target key youngster",
+  "hashtags": [
+   "#Liverpool",
+   "#BayernMunich",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-21T18:00:00Z",
+  "seconds": 45,
+  "headline": "Liverpool transfer news: Rio Ngumoha update as Bayern Munich 'agreement' revealed amid January contract worry - Sports Mole",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
