@@ -846,5 +846,55 @@
   "seconds": 45,
   "headline": "Liverpool transfer news: Rio Ngumoha update as Bayern Munich 'agreement' revealed amid January contract worry - Sports Mole",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Man Utd's Survival Crisis: Can They Sign Anyone?",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-22T11:00:00Z",
+  "seconds": 43,
+  "headline": "'That football club's in big trouble' - Wayne Rooney and Alan Shearer warn rock-bottom Man Utd they will struggle to attract January signings to save Mauricio Pochettino from Premier League relegation - LiveScore",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Manchester United's Critical January: Can They Save Their Season?",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Pochettino"
+  ],
+  "publish_at": "2026-12-22T15:00:00Z",
+  "seconds": 200,
+  "headline": "Man Utd transfers: Mauricio Pochettino's struggling side face most significant transfer window ever - but do they have money to spend?",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Man Utd to Revive Interest in Fulham Defender?",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#FulhamFC",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-22T18:00:00Z",
+  "seconds": 42,
+  "headline": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
