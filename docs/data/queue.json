@@ -896,5 +896,56 @@
   "seconds": 42,
   "headline": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk - Sky Sports",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Could Ivan Toney Solve Man United's Striker Crisis in January?",
+  "hashtags": [
+   "#ManUtd",
+   "#IvanToney",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-23T11:00:00Z",
+  "seconds": 44,
+  "headline": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Man United Transfer Overhaul: Zirkzee Exit & New Striker Target",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Football",
+   "#Zirkzee"
+  ],
+  "publish_at": "2026-12-23T15:00:00Z",
+  "seconds": 269,
+  "headline": "Man Utd target Brazilian striker with Zirkzee set for January exit - Euro Transfer News - TNT Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Liverpool Lead Man Utd in \u00a330m Transfer Race!",
+  "hashtags": [
+   "#Liverpool",
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-23T18:00:00Z",
+  "seconds": 40,
+  "headline": "Liverpool transfer news: Reds now lead Man Utd in \u00a330m left-back race as major boost revealed - Sports Mole",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
