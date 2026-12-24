@@ -20,24 +20,6 @@
  {
   "slot": "slot1_short",
   "format": "short",
-  "status": "failed",
-  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "failed",
-  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "failed",
-  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
   "status": "rendered (dry run)",
   "title": "Liverpool Shock Transfer: Jarell Quansah Returning to Anfield?",
   "hashtags": [
@@ -946,6 +928,56 @@
   "publish_at": "2026-12-23T18:00:00Z",
   "seconds": 40,
   "headline": "Liverpool transfer news: Reds now lead Man Utd in \u00a330m left-back race as major boost revealed - Sports Mole",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Ivan Toney to Man Utd? Red Devils Eye January Move",
+  "hashtags": [
+   "#ManUtd",
+   "#IvanToney",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-24T11:00:00Z",
+  "seconds": 48,
+  "headline": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Man Utd's \u00a3143m Clear-Out: Who Is Leaving Old Trafford?",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Football"
+  ],
+  "publish_at": "2026-12-24T15:00:00Z",
+  "seconds": 155,
+  "headline": "Man United have given 7 stars January transfer green lights for \u00a3143million boost",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Is John Stones Heading to Manchester United?",
+  "hashtags": [
+   "#JohnStones",
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-24T18:00:00Z",
+  "seconds": 41,
+  "headline": "John Stones transfer news \u2013 odds: Man Utd favourites as Chelsea, Newcastle and Tottenham eye former Man City star - The Sun",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
