@@ -2,24 +2,6 @@
  {
   "slot": "slot1_short",
   "format": "short",
-  "status": "failed",
-  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "failed",
-  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "failed",
-  "error": "404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
   "status": "rendered (dry run)",
   "title": "Liverpool Shock Transfer: Jarell Quansah Returning to Anfield?",
   "hashtags": [
@@ -978,6 +960,58 @@
   "publish_at": "2026-12-24T18:00:00Z",
   "seconds": 41,
   "headline": "John Stones transfer news \u2013 odds: Man Utd favourites as Chelsea, Newcastle and Tottenham eye former Man City star - The Sun",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Arsenal Target Vinicius Jr in Shocking January Move?",
+  "hashtags": [
+   "#Arsenal",
+   "#PremierLeague",
+   "#TransferNews",
+   "#RealMadrid",
+   "#ViniciusJr",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-25T11:00:00Z",
+  "seconds": 44,
+  "headline": "Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window - Sky Sports :: Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "The \u00a333.4m Tug-of-War: Liverpool Target Barcelona's Alejandro Balde",
+  "hashtags": [
+   "#LiverpoolFC",
+   "#TransferNews",
+   "#Barcelona",
+   "#ManUtd",
+   "#PremierLeague"
+  ],
+  "publish_at": "2026-12-25T15:00:00Z",
+  "seconds": 153,
+  "headline": "Liverpool Transfer Rumour: Barcelona Star Alejandro Balde Prefers Anfield Over Man Utd in \u00a333.4m Switch - Dave.Sport",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Mass Man Utd Exodus? 7 Stars Facing January Exits",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#MUFC",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-25T18:00:00Z",
+  "seconds": 40,
+  "headline": "Man Utd Transfer News: Martinez and Maguire in focus as seven stars face January exits",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
