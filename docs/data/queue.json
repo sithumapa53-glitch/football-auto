@@ -2,55 +2,6 @@
  {
   "slot": "slot1_short",
   "format": "short",
-  "status": "rendered (dry run)",
-  "title": "Liverpool Shock Transfer: Jarell Quansah Returning to Anfield?",
-  "hashtags": [
-   "#LiverpoolFC",
-   "#TransferNews",
-   "#LFC",
-   "#PremierLeague",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T11:00:00Z",
-  "seconds": 43,
-  "headline": "Liverpool transfer news: Reds increasingly likely to re-sign Jarell Quansah from Bayer Leverkusen - Paper Talk - Sky Sports"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "rendered (dry run)",
-  "title": "Man Utd Defensive Crisis: January Transfers Needed",
-  "hashtags": [
-   "#ManUtd",
-   "#Pochettino",
-   "#TransferNews",
-   "#PremierLeague",
-   "#ChampionsLeague"
-  ],
-  "publish_at": "2026-12-09T15:00:00Z",
-  "seconds": 271,
-  "headline": "Man Utd 1-1 RB Leipzig: Alarming defensive stats highlight Mauricio Pochettino's need for signings in January transfer window - Sky Sports"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "rendered (dry run)",
-  "title": "Vinicius Jr Offered to Arsenal? Huge Transfer Updates!",
-  "hashtags": [
-   "#Football",
-   "#Transfers",
-   "#Arsenal",
-   "#ManUtd",
-   "#PremierLeague",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T18:00:00Z",
-  "seconds": 42,
-  "headline": "Transfer news LIVE: Arsenal offered Vinicius Jr; Nico Paz move; Man Utd want Chelsea target; Liverpool latest - London Evening Standard"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
   "status": "scheduled",
   "title": "Arsenal Offered Vinicius Jr? Premier League Transfer Chaos!",
   "hashtags": [
@@ -1012,6 +963,55 @@
   "publish_at": "2026-12-25T18:00:00Z",
   "seconds": 40,
   "headline": "Man Utd Transfer News: Martinez and Maguire in focus as seven stars face January exits",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Man Utd's Shock Transfer Targets Revealed!",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-26T11:00:00Z",
+  "seconds": 38,
+  "headline": "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very open' to joining - Paper Talk | Football News - Sky Sports",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Why Premier League Boxing Day Football Is Under Threat",
+  "hashtags": [
+   "#PremierLeague",
+   "#BoxingDay",
+   "#Football",
+   "#PL"
+  ],
+  "publish_at": "2026-12-26T15:00:00Z",
+  "seconds": 254,
+  "headline": "Boxing Day football is a sacred tradition \u2013 Premier League must NEVER cave to soft winter break calls",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Should Trent Alexander-Arnold Move to Bayern Munich?",
+  "hashtags": [
+   "#Football",
+   "#BayernMunich",
+   "#TrentAlexanderArnold",
+   "#TransferNews",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-26T18:00:00Z",
+  "seconds": 42,
+  "headline": "Pundit still thinks Trent Alexander-Arnold would benefit from Bayern Munich move - Bavarian Football Works",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
  }
 ]
