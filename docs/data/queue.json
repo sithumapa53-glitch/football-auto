@@ -2,62 +2,6 @@
  {
   "slot": "slot1_short",
   "format": "short",
-  "status": "scheduled",
-  "title": "Arsenal Offered Vinicius Jr? Premier League Transfer Chaos!",
-  "hashtags": [
-   "#Arsenal",
-   "#TransferNews",
-   "#PremierLeague",
-   "#RealMadrid",
-   "#ManUtd",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T11:00:00Z",
-  "seconds": 43,
-  "headline": "Transfer news LIVE: Arsenal offered Vinicius Jr; Nico Paz move; Man Utd want Chelsea target; Liverpool latest - London Evening Standard",
-  "video_id": "5G7Pr8MgpEY",
-  "url": "https://youtu.be/5G7Pr8MgpEY"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "scheduled",
-  "title": "Why Mauricio Pochettino Urgently Needs January Signings at Man Utd",
-  "hashtags": [
-   "#ManUtd",
-   "#Pochettino",
-   "#TransferNews",
-   "#PremierLeague",
-   "#Football"
-  ],
-  "publish_at": "2026-12-09T15:00:00Z",
-  "seconds": 271,
-  "headline": "Man Utd 1-1 RB Leipzig: Alarming defensive stats highlight Mauricio Pochettino's need for signings in January transfer window - Sky Sports",
-  "video_id": "JlsHp0_ORm0",
-  "url": "https://youtu.be/JlsHp0_ORm0"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "scheduled",
-  "title": "Liverpool target dramatic transfer return for Jarell Quansah?",
-  "hashtags": [
-   "#LiverpoolFC",
-   "#TransferNews",
-   "#PremierLeague",
-   "#LFC",
-   "#BayerLeverkusen",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T18:00:00Z",
-  "seconds": 43,
-  "headline": "Liverpool transfer news: Reds increasingly likely to re-sign Jarell Quansah from Bayer Leverkusen - Paper Talk - Sky Sports",
-  "video_id": "w7yN81SSyNM",
-  "url": "https://youtu.be/w7yN81SSyNM"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
   "status": "rendered (dry run)",
   "title": "Man Utd Transfer Latest: Signings, Contracts & Rumours!",
   "hashtags": [
@@ -1013,5 +957,33 @@
   "seconds": 42,
   "headline": "Pundit still thinks Trent Alexander-Arnold would benefit from Bayern Munich move - Bavarian Football Works",
   "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Man Utd January Transfer Plans: Pochettino's Big Update",
+  "hashtags": [
+   "#ManUtd",
+   "#PremierLeague",
+   "#TransferNews",
+   "#Pochettino"
+  ],
+  "publish_at": "2026-12-27T15:00:00Z",
+  "seconds": 156,
+  "headline": "Mauricio Pochettino gives Manchester United January transfer plans update: 'We are working on it'",
+  "error": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
  }
 ]
