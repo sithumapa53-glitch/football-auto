@@ -2,55 +2,6 @@
  {
   "slot": "slot1_short",
   "format": "short",
-  "status": "rendered (dry run)",
-  "title": "Man Utd Transfer Latest: Signings, Contracts & Rumours!",
-  "hashtags": [
-   "#ManUtd",
-   "#TransferNews",
-   "#PremierLeague",
-   "#Football",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T11:00:00Z",
-  "seconds": 47,
-  "headline": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "rendered (dry run)",
-  "title": "European Giants Transfer Updates: Real Madrid, Barca, PSG & Bayern",
-  "hashtags": [
-   "#Football",
-   "#Transfers",
-   "#RealMadrid",
-   "#Barcelona",
-   "#BayernMunich"
-  ],
-  "publish_at": "2026-12-09T15:00:00Z",
-  "seconds": 278,
-  "headline": "European football news and transfers: Barcelona, Real Madrid, PSG, Bayern Munich latest and more - Sky Sports"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "rendered (dry run)",
-  "title": "Middlesbrough Stun West Ham with 2-0 Victory!",
-  "hashtags": [
-   "#Football",
-   "#WestHam",
-   "#Middlesbrough",
-   "#EFL",
-   "#Championship",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T18:00:00Z",
-  "seconds": 42,
-  "headline": "West Ham 0-2 Middlesbrough | Championship highlights | Football News - Sky Sports"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
   "status": "scheduled",
   "title": "Arsenal Transfer News: Nusa Chosen Over Vinicius?",
   "hashtags": [
@@ -985,5 +936,57 @@
   "format": "short",
   "status": "failed",
   "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Bayern Munich Approach Marcus Rashford? Pochettino Responds!",
+  "hashtags": [
+   "#ManchesterUnited",
+   "#BayernMunich",
+   "#MarcusRashford",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-28T11:00:00Z",
+  "seconds": 47,
+  "headline": "Marcus Rashford transfer news: Mauricio Pochettino says Man Utd exit 'not on the table' amid Bayern Munich interest - Sky Sports",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Erling Haaland to Real Madrid? The Huge Transfer Twist Explained",
+  "hashtags": [
+   "#Haaland",
+   "#ManCity",
+   "#RealMadrid",
+   "#TransferNews",
+   "#Football"
+  ],
+  "publish_at": "2026-12-28T15:00:00Z",
+  "seconds": 185,
+  "headline": "Man City Transfer Rumour: Huge Real Madrid Twist as Erling Haaland Linked if Vinicius Junior Leaves",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Arsenal's \u20ac100m Move for Juventus Star?",
+  "hashtags": [
+   "#Arsenal",
+   "#TransferNews",
+   "#KenanYildiz",
+   "#PremierLeague",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-28T18:00:00Z",
+  "seconds": 36,
+  "headline": "Arsenal Transfer Rumour: Gunners Make Fresh Enquiries for Juventus Star Kenan Yildiz as \u20ac100m Door Opens",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
  }
 ]
