@@ -3,60 +3,6 @@
   "slot": "slot1_short",
   "format": "short",
   "status": "scheduled",
-  "title": "Arsenal Transfer News: Nusa Chosen Over Vinicius?",
-  "hashtags": [
-   "#Arsenal",
-   "#PremierLeague",
-   "#Transfers",
-   "#Gunners",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-10T11:00:00Z",
-  "seconds": 44,
-  "headline": "Arsenal told to sign Nusa over Vinicius as Romano claims January transfer to happen on one condition - Football365",
-  "video_id": "qzdZGSyleu4",
-  "url": "https://youtu.be/qzdZGSyleu4"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "scheduled",
-  "title": "Arsenal Transfer Latest: Live Updates on Signings, Loans and Contracts",
-  "hashtags": [
-   "#Arsenal",
-   "#Transfers",
-   "#PremierLeague",
-   "#FootballNews"
-  ],
-  "publish_at": "2026-12-09T15:00:00Z",
-  "seconds": 277,
-  "headline": "Arsenal transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts - Sky Sports",
-  "video_id": "-TdgTZaxeZA",
-  "url": "https://youtu.be/-TdgTZaxeZA"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "scheduled",
-  "title": "Middlesbrough Stun West Ham with 2-0 Win!",
-  "hashtags": [
-   "#Middlesbrough",
-   "#WestHam",
-   "#Championship",
-   "#SkySports",
-   "#Football",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-09T18:00:00Z",
-  "seconds": 39,
-  "headline": "West Ham 0-2 Middlesbrough | Championship highlights | Football News - Sky Sports",
-  "video_id": "zNVnS7ZS1D8",
-  "url": "https://youtu.be/zNVnS7ZS1D8"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
-  "status": "scheduled",
   "title": "Why Man Utd's January Transfer Plans Just Took a Huge Hit",
   "hashtags": [
    "#ManUtd",
@@ -987,6 +933,59 @@
   "publish_at": "2026-12-28T18:00:00Z",
   "seconds": 36,
   "headline": "Arsenal Transfer Rumour: Gunners Make Fresh Enquiries for Juventus Star Kenan Yildiz as \u20ac100m Door Opens",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Big Blow for Man Utd and Liverpool in Balde Race",
+  "hashtags": [
+   "#TransferNews",
+   "#LFC",
+   "#MUFC",
+   "#Barcelona",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-29T11:00:00Z",
+  "seconds": 39,
+  "headline": "Liverpool, Man Utd receive 'fatal blow' in Alejandro Balde chase after Barcelona transfer decision",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Man Utd Weighing Up Shock Move for 711-Goal Striker?",
+  "hashtags": [
+   "#ManUtd",
+   "#TransferNews",
+   "#Lewandowski",
+   "#PremierLeague",
+   "#FootballNews"
+  ],
+  "publish_at": "2026-12-29T15:00:00Z",
+  "seconds": 274,
+  "headline": "Man Utd Transfer Rumour: Robert Lewandowski Open to January Move as United Weigh 711-Goal Striker",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Arsenal's \u20ac100m Battle for Kenan Yildiz!",
+  "hashtags": [
+   "#Arsenal",
+   "#Chelsea",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2026-12-29T18:00:00Z",
+  "seconds": 37,
+  "headline": "Arsenal transfer news: \u20ac100m Yildiz question as Arteta faces big decision over rival Chelsea target",
   "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
  }
 ]
