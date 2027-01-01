@@ -3,62 +3,6 @@
   "slot": "slot1_short",
   "format": "short",
   "status": "scheduled",
-  "title": "Arsenal Target Antonio Nusa as January Interest Intensifies",
-  "hashtags": [
-   "#Arsenal",
-   "#TransferNews",
-   "#PremierLeague",
-   "#AntonioNusa",
-   "#Gunners",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-12T11:00:00Z",
-  "seconds": 41,
-  "headline": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window - Sky Sports",
-  "video_id": "LlIMAaLLoXs",
-  "url": "https://youtu.be/LlIMAaLLoXs"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "scheduled",
-  "title": "Middlesbrough Take Firm Stance on Will Lankshear Amid PL Interest",
-  "hashtags": [
-   "#TransferNews",
-   "#PremierLeague",
-   "#MiddlesbroughFC",
-   "#Everton",
-   "#NewcastleUnited"
-  ],
-  "publish_at": "2026-12-12T15:00:00Z",
-  "seconds": 211,
-  "headline": "Will Lankshear transfer news: Middlesbrough insist striker not for sale amid interest from Everton and Newcastle - Sky Sports",
-  "video_id": "LMgpyNNyf6o",
-  "url": "https://youtu.be/LMgpyNNyf6o"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "scheduled",
-  "title": "Arsenal Hold Talks for Brazilian Starlet Breno Sales!",
-  "hashtags": [
-   "#Arsenal",
-   "#TransferNews",
-   "#PremierLeague",
-   "#AFC",
-   "#BrenoSales",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-12T18:00:00Z",
-  "seconds": 39,
-  "headline": "Arsenal transfer news: Gunners hold further talks over move for Vasco da Gama starlet Breno Sales - Paper Talk - Sky Sports",
-  "video_id": "j1YvrsgVASA",
-  "url": "https://youtu.be/j1YvrsgVASA"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
-  "status": "scheduled",
   "title": "Arsenal Transfer Shortlist: Vinicius Jr Off the Table?",
   "hashtags": [
    "#Arsenal",
@@ -979,6 +923,59 @@
   "publish_at": "2026-12-31T18:00:00Z",
   "seconds": 38,
   "headline": "Arsenal Transfer News: PSG Surge Ahead in Kenan Yildiz Race as Arsenal Face \u00a384m January Decision - Dave.Sport",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Arsenal's \u00a3100m Transfer Battle: The Race for Alex Scott",
+  "hashtags": [
+   "#Arsenal",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Chelsea",
+   "#AlexScott",
+   "#Shorts"
+  ],
+  "publish_at": "2027-01-01T11:00:00Z",
+  "seconds": 35,
+  "headline": "Arsenal Transfer Rumour: Arteta Joins Race for \u00a3100m Bournemouth Midfielder Alex Scott as Gunners Challenge Chelsea for January Signing - Dave.Sport",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Real Madrid Agree Deal for Man Utd Starlet JJ Gabriel",
+  "hashtags": [
+   "#ManUtd",
+   "#RealMadrid",
+   "#TransferNews",
+   "#PremierLeague",
+   "#LaLiga"
+  ],
+  "publish_at": "2027-01-01T15:00:00Z",
+  "seconds": 288,
+  "headline": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet - Sky Sports",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Chelsea Hijack: Premier League Giants Fight for Mohamed Belloumi",
+  "hashtags": [
+   "#Football",
+   "#TransferNews",
+   "#ChelseaFC",
+   "#Arsenal",
+   "#ManUtd",
+   "#Shorts"
+  ],
+  "publish_at": "2027-01-01T18:00:00Z",
+  "seconds": 37,
+  "headline": "Chelsea Transfer News: Blues Enter Three-Way Race for Hull City Winger Mohamed Belloumi as Arsenal and Man Utd Circle - Dave.Sport",
   "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
  }
 ]
