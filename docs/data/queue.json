@@ -3,61 +3,6 @@
   "slot": "slot1_short",
   "format": "short",
   "status": "scheduled",
-  "title": "Arsenal Transfer Shortlist: Vinicius Jr Off the Table?",
-  "hashtags": [
-   "#Arsenal",
-   "#PremierLeague",
-   "#TransferNews",
-   "#RealMadrid",
-   "#Gunners",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-13T11:00:00Z",
-  "seconds": 41,
-  "headline": "Arsenal transfer news: Real Madrid star Vinicius Jr off the table as club draw up eight-man January shortlist of forward targets - Paper Talk - Sky Sports",
-  "video_id": "Fyv5JdYD_Sk",
-  "url": "https://youtu.be/Fyv5JdYD_Sk"
- },
- {
-  "slot": "slot2_long",
-  "format": "long",
-  "status": "scheduled",
-  "title": "What's Going Wrong at Man City? 3-3 Chelsea Chaos & Stats Drop",
-  "hashtags": [
-   "#ManCity",
-   "#ChelseaFC",
-   "#PremierLeague",
-   "#Maresca",
-   "#FootballNews"
-  ],
-  "publish_at": "2026-12-13T15:00:00Z",
-  "seconds": 257,
-  "headline": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side",
-  "video_id": "tWcHNO_0EnQ",
-  "url": "https://youtu.be/tWcHNO_0EnQ"
- },
- {
-  "slot": "slot3_short",
-  "format": "short",
-  "status": "scheduled",
-  "title": "Are Manchester City's Attacking Struggles Becoming a Problem?",
-  "hashtags": [
-   "#ManCity",
-   "#PremierLeague",
-   "#ChampionsLeague",
-   "#FootballNews",
-   "#Shorts"
-  ],
-  "publish_at": "2026-12-13T18:00:00Z",
-  "seconds": 42,
-  "headline": "Man City attacking stats have dropped off and cost them in recent Premier League and Champions League run - Sky Sports",
-  "video_id": "ZzsmqOPP1N4",
-  "url": "https://youtu.be/ZzsmqOPP1N4"
- },
- {
-  "slot": "slot1_short",
-  "format": "short",
-  "status": "scheduled",
   "title": "Are Man Utd Really in a Relegation Battle?",
   "hashtags": [
    "#ManUtd",
@@ -976,6 +921,58 @@
   "publish_at": "2027-01-01T18:00:00Z",
   "seconds": 37,
   "headline": "Chelsea Transfer News: Blues Enter Three-Way Race for Hull City Winger Mohamed Belloumi as Arsenal and Man Utd Circle - Dave.Sport",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot1_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Virgil van Dijk Free to Talk to Clubs as January Window Opens!",
+  "hashtags": [
+   "#LiverpoolFC",
+   "#VanDijk",
+   "#TransferNews",
+   "#PremierLeague",
+   "#Football",
+   "#Shorts"
+  ],
+  "publish_at": "2027-01-02T11:00:00Z",
+  "seconds": 43,
+  "headline": "Liverpool transfer news: Virgil van Dijk contract 'talks' update as January window opens with captain free to speak to clubs - Sports Mole",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot2_long",
+  "format": "long",
+  "status": "failed",
+  "title": "Real Madrid Agree Deal for Man Utd 16-Year-Old Starlet",
+  "hashtags": [
+   "#RealMadrid",
+   "#ManUtd",
+   "#TransferNews",
+   "#PremierLeague",
+   "#LaLiga"
+  ],
+  "publish_at": "2027-01-02T15:00:00Z",
+  "seconds": 282,
+  "headline": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet",
+  "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+ },
+ {
+  "slot": "slot3_short",
+  "format": "short",
+  "status": "failed",
+  "title": "Marcus Rashford to Bayern Munich? Major Exit Update!",
+  "hashtags": [
+   "#MarcusRashford",
+   "#ManUtd",
+   "#BayernMunich",
+   "#TransferNews",
+   "#Shorts"
+  ],
+  "publish_at": "2027-01-02T18:00:00Z",
+  "seconds": 39,
+  "headline": "Man United transfer news: Major Marcus Rashford to Bayern Munich update as \"permanent\" January exit rumours persist - Sports Mole",
   "error": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
  }
 ]
